@@ -20,8 +20,8 @@ const {title, answers, question_number, question_type, points} = Astro.props;
 <fieldset class="question" data-question={question_number}>
     <legend
             class="question__title-container">
-        <div class="question__title" set:html={renderMath((question_number + 1) + ".) " + title)} />
-        <div class="question__points u-center">{"(" + points + " body)"}</div>
+        <span class="question__title" set:html={renderMath((question_number + 1) + ".) " + title)} />
+        <span class="question__points u-center">{"(" + points + " body)"}</span>
     </legend>
     {
         checkString(question_type, "close") && answers.map((answer, i) =>

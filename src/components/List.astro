@@ -73,7 +73,7 @@ const card_attributes = {"open": !short_variant}
                 </summary>
                 <div class="list__container">
                     {item.data.map((value, j) =>
-                            <a class="list__card-subtitle action-btn action-btn--contrast"
+                            <a class="list__card-subtitle btn btn--action"
                                href=`${import.meta.env.BASE_URL}${collection_name}/${value.id}/`
                             >{(i + 1) + "." + (j + 1) + ". " + value.title}
                             </a>

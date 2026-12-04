@@ -11,11 +11,11 @@ const classes_list = classes === undefined ? [] : classes.split(" ");
 
 ---
 
-<html lang="en">
+<html lang="cs">
 <head>
     <meta charset="utf-8"/>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
-    <link rel="icon" href="/favicon.ico"/>
+    <link rel="icon" type="image/svg+xml" href=`${import.meta.env.BASE_URL}favicon.svg`/>
+    <link rel="icon" href=`${import.meta.env.BASE_URL}/favicon.ico`/>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Average+Sans&family=Londrina+Shadow&family=Russo+One&display=swap"
@@ -23,6 +23,7 @@ const classes_list = classes === undefined ? [] : classes.split(" ");
     <link rel="stylesheet" href=`${import.meta.env.BASE_URL}styles/styles.css`/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="generator" content={Astro.generator}/>
+    <script src=`${import.meta.env.BASE_URL}js/dark_theme.js` defer/>
     <title>Mathematics Vector</title>
 </head>
 <body class:list={classes_list} data-base-url={import.meta.env.BASE_URL}>

@@ -32,7 +32,7 @@
     padding: var(--space-2xs) var(--space-xs);
     height: fit-content;
     background: var(--color-background);
-    color: var(--color-text-secondary-contrast);
+    color: var(--color-text-primary-contrast);
     margin-top: auto;
 }
 

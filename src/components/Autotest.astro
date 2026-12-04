@@ -23,6 +23,6 @@ const {autotests} = Astro.props;
         )
     }
     <button class="autotest__submit btn btn--contrast" id="autotest__submit">Vyhodnotit</button>
-    <script type="text/javascript" src=`${import.meta.env.BASE_URL}js/autotest.js` defer/>
+    <script src=`${import.meta.env.BASE_URL}js/autotest.js` defer/>
 </form>
 <AutotestResult title={autotests.title}/>

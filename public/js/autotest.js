@@ -72,7 +72,7 @@ function EvaluateAutotest(data) {
     result_progressbar.style.width = (success_rate * 100) + "%";
 
     result_background.classList.remove("u-hidden");
-    result_window.classList.remove("u-hidden");
+    result_window.showModal();
 
     result_correct_answers.innerHTML = right_answers;
     result_incorrect_answers.innerHTML = questions.length - right_answers;

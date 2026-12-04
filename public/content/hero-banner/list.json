@@ -1,26 +1,31 @@
-[
-  {
-    "title": "Rovnice",
-    "description": "Zdokonal se v řešení rovnice.",
-    "tags": ["populární"],
-    "href": "topics/#rovnice_nerovnice"
-  },
-  {
-    "title": "Funkce",
-    "description": "Nejdou ti funkce? Zkus některý z našich materiálů!",
-    "tags": ["nové"],
-    "href": "topics/#funkce"
-  },
-  {
-    "title": "Rovnice",
-    "description": "Zdokonal se v řešení rovnice.",
-    "tags": ["populární"],
-    "href": "topics/#rovnice_nerovnice"
-  },
-  {
-    "title": "Funkce",
-    "description": "Nejdou ti funkce? Zkus některý z našich materiálů!",
-    "tags": ["populární"],
-    "href": "topics/#funkce"
-  }
-]
+{
+  "subtitle": "Matematika pro střední školy",
+  "list": [
+    "Všechny materiály na jednom místě",
+    "Možnost ověření znalostí autotesty"
+  ],
+  "cards": [
+    {
+      "title": "Rovnice",
+      "description": "Zdokonal se v řešení rovnice.",
+      "tags": [
+        "populární"
+      ],
+      "href": "topics/#rovnice_nerovnice"
+    },
+    {
+      "title": "Funkce",
+      "description": "Nejdou ti funkce? Zkus některý z našich materiálů!",
+      "tags": [
+        "nové"
+      ],
+      "href": "topics/#funkce"
+    },
+    {
+      "title": "Geometrie",
+      "description": "Máš strach z geometrie? Nevadí, my tě ji doučíme!",
+      "tags": [],
+      "href": "topics/#geometrie"
+    }
+  ]
+}

@@ -1,17 +1,21 @@
-/* TODO: try to merge btn and action-btn components into one */
+
 .btn {
     border-radius: var(--corner-radius-1);
     border: none;
     padding: var(--space-xs);
     cursor: pointer;
-    display:flex;
+    display: flex;
     justify-content: center;
     align-items: center;
     text-decoration: none;
-    color: var(--color-text-secondary);
+    color: var(--color-text-primary);
 }
 
-.btn:hover {
+.btn:focus-visible {
+    outline: var(--border-width-3) solid var(--color-outline);
+}
+
+.btn--action:hover {
     color: var(--color-text-hover);
 }
 

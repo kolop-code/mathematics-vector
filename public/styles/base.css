@@ -15,17 +15,9 @@ body.content-view {
     grid-template-rows: auto 1fr auto;
 }
 
-header {
-
-}
-
 main {
     flex: 1;
     padding: 0 10%;
-}
-
-footer {
-
 }
 
 .content-view header {
@@ -46,12 +38,66 @@ footer {
     grid-area: footer;
 }
 
+h2 {
+    font-size: var(--font-size-xxl);
+}
+
 .katex-html {
     display: none;
 }
 
 .katex-mathml {
     font-family: KaTeX_Math, math, sans-serif;
+}
+
+
+.markdown {
+    font-family: var(--font-primary), sans-serif;
+    color: var(--color-text-primary-contrast);
+
+    & hr {
+        background: var(--color-text-primary-contrast);
+    }
+}
+
+.markdown ul {
+    padding-left: var(--space-l);
+}
+
+.markdown li {
+    font-size: var(--font-size-xm);
+}
+
+.markdown p {
+    font-size: var(--font-size-xm);
+    line-height: 1.2em;
+}
+
+.markdown .katex-html {
+    /*display: none;*/
+}
+
+.markdown .katex-mathml {
+    font-size: var(--font-size-xm);
+}
+
+.markdown h1 {
+    font-size: var(--font-size-xxl);
+    padding: var(--space-m) 0;
+}
+
+.markdown h2 {
+    font-size: var(--font-size-xl);
+    padding: var(--space-m) 0;
+}
+
+.markdown h3 {
+    font-size: var(--font-size-l);
+    padding: var(--space-m) 0;
+}
+
+.markdown math {
+    padding: var(--space-l) 0;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -64,7 +110,7 @@ footer {
     color-scheme: dark;
 }
 
-@media (width < 768px) {
+@media (width < 1024px) {
     body.content-view {
         display: grid;
         grid-template-areas: "header header" "main main" "footer footer";
@@ -74,5 +120,11 @@ footer {
 
     .content-view main {
         padding: 0 2.5%;
+    }
+
+    .markdown h1, h2, h3 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 }

@@ -2,13 +2,12 @@
 
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import List from "../../components/List.astro";
-import TitleH from "../../components/TitleH.astro";
 
 ---
 
 <BaseLayout>
     <main>
-        <TitleH level={2} classes="u-pub-m">Autotesty</TitleH>
+        <h2 class="u-pub-m">Autotesty</h2>
         <List short_variant={false} collection_name="autotests"></List>
     </main>
 </BaseLayout>

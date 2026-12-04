@@ -1,13 +1,11 @@
 
-@layer reset, tokens, base, components, utilities, theme;
+@layer reset, tokens, base, components, utilities;
 
 @import url(reset.css) layer(reset);
 @import url(tokens.css) layer(tokens);
 @import url(base.css) layer(base);
 
-@import url(components/action-button.css) layer(components);
 @import url(components/btn.css) layer(components);
-@import url(components/title-h.css) layer(components);
 @import url(components/header-nav.css) layer(components);
 @import url(components/list.css) layer(components);
 @import url(components/markdown.css) layer(components);
@@ -17,4 +15,3 @@
 @import url(components/card.css) layer(components);
 
 @import url(utilities.css) layer(utilities);
-@import url(theme/theme-1.css) layer(theme);

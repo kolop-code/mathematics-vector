@@ -3,7 +3,6 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import List from "../../components/List.astro";
 import {getCollection} from "astro:content";
-import TitleH from "../../components/TitleH.astro";
 import Autotest from "../../components/Autotest.astro";
 import Sidebar from "../../components/Sidebar.astro";
 
@@ -26,7 +25,7 @@ const {autotest} = Astro.props;
 
 <BaseLayout classes="content-view">
     <main>
-        <TitleH level={2}>{autotest.data.title}</TitleH>
+        <h2>{autotest.data.title}</h2>
         <Autotest autotests={autotest.data}></Autotest>
     </main>
     <Sidebar>

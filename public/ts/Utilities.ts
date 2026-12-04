@@ -8,11 +8,6 @@ import remarkParse from "remark-parse";
 import remarkRehype from "remark-rehype";
 import rehypeStringify from "rehype-stringify";
 
-type CreateUnion<Max extends number, Accumulator extends number[] = []> = Accumulator["length"] extends Max
-    ? Accumulator[number] : CreateUnion<Max, [...Accumulator, Accumulator["length"]]>;
-
-export type IntRange<Min extends number, Max extends number> = Exclude<CreateUnion<Max>, CreateUnion<Min>>;
-
 export type CollectionNames = keyof typeof collections;
 
 const processor = unified()

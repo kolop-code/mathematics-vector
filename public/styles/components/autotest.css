@@ -64,13 +64,17 @@
     height: var(--result-height);
     border-radius: var(--corner-radius-2);
     background: var(--color-background);
-    z-index: 60;
     position: absolute;
     top: calc(50% - var(--result-height)/2);
     left: calc(50% - var(--result-width)/2);
     transform: translate(0, 0);
+    border: none;
+}
+
+.result__container {
     display: flex;
     flex-direction: column;
+    height: 100%;
 }
 
 .result__background {
@@ -86,6 +90,7 @@
 
 .result__title {
     font-size: var(--font-size-xl);
+    padding: var(--space-xs);
 }
 
 .result__progressbar {
@@ -107,19 +112,20 @@
 
 .result__success-rate {
     position: absolute;
-    color: var(--color-text-primary);
+    color: var(--color-text-primary-contrast);
     inset: 0;
 }
 
 .result__return {
     padding: var(--space-xs);
-    margin: auto var(--space-s) var(--space-s) var(--space-s);
+    margin: var(--space-s);
 }
 
 .result__stats {
     display: grid;
+    flex: 1;
     grid-template-columns: 3fr 4fr;
-    grid-template-rows: repeat(auto-fill, 1fr);
+    grid-template-rows: repeat(3, 25px);
     padding: 0 var(--space-xs);
 }
 
