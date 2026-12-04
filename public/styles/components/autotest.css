@@ -56,6 +56,10 @@
     border-radius: var(--corner-radius-2);
 }
 
+.answer__container {
+    display: flex;
+}
+
 .result {
     --result-width: clamp(20rem, 30vw, 25rem);
     --result-height: clamp(20rem, 30vh, 30rem);;
