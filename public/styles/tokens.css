@@ -1,6 +1,6 @@
 
 :root {
-    --primary-color: light-dark(#239ef3, #14608e);
+    --primary-color: #14608e;
     --secondary-color: #0330ed;
 
     --color-background: light-dark(#ffffff, #212125);
