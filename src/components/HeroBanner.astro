@@ -1,0 +1,28 @@
+---
+
+import list from "../../public/content/hero-banner/list.json"
+import Card from "./Card.astro";
+
+---
+
+<div class="hero-banner">
+    <h2 class="hero-banner__title u-center">{list.subtitle}</h2>
+    <ul class="hero-banner__list">
+        {
+            list.list.map((subtitle, i) =>
+                <li>{subtitle}</li>
+            )
+        }
+    </ul>
+    <div class="hero-banner__grid">
+        {
+            list.cards.map((object, i) =>
+                <Card title={object.title}
+                      descriptions={object.description}
+                      tags={object.tags}
+                      href={object.href}
+                      />
+            )
+        }
+    </div>
+</div>

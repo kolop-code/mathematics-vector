@@ -1,0 +1,13 @@
+---
+
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import List from "../../components/List.astro";
+
+---
+
+<BaseLayout>
+    <main>
+        <h2 class="u-pub-m">Témata</h2>
+        <List short_variant={false} collection_name="topics"></List>
+    </main>
+</BaseLayout>

@@ -1,0 +1,48 @@
+
+:root {
+    --primary-color: light-dark(#239ef3, #14608e);
+    --secondary-color: #0330ed;
+
+    --color-background: light-dark(#ffffff, #212125);
+
+    --color-text-primary: #ffffff;
+    --color-text-primary-contrast: light-dark(#000, #fff);
+
+    --color-text-hover: #b6b6b6;
+    --color-outline: #b007ca;
+
+    --color-border-primary: #ffffff;
+    --color-border-secondary: var(--primary-color);
+
+    --color-incorrect: #c60505;
+    --color-correct: #07d107;
+
+    --font-title-h1: "Russo One";
+    --font-primary: Arial, Helvetica;
+
+    --space-2xs: 0.25rem;
+    --space-xs: calc(var(--space-2xs) * 2);
+    --space-s: calc(var(--space-2xs) * 3);
+    --space-m: calc(var(--space-2xs) * 4);
+    --space-l: calc(var(--space-2xs) * 6);
+    --space-xl: calc(var(--space-2xs) * 8);
+    --space-xxl: calc(var(--space-2xs) * 12);
+
+    --corner-radius-1: 4px;
+    --corner-radius-2: 8px;
+    --corner-radius-3: 12px;
+
+    --border-width-1: 1px;
+    --border-width-2: 2px;
+    --border-width-3: 3px;
+
+    --font-size-xxs: 0.5em;
+    --font-size-xs: calc(var(--font-size-xxs) * 1.25);
+    --font-size-s: calc(var(--font-size-xxs) * 1.5);
+    --font-size-m: calc(var(--font-size-xxs) * 2);
+    --font-size-xm: calc(var(--font-size-xxs) * 2.5);
+    --font-size-l: calc(var(--font-size-xxs) * 3);
+    --font-size-xl: calc(var(--font-size-xxs) * 4);
+    --font-size-xxl: calc(var(--font-size-xxs) * 6);
+    --font-size-3xl: calc(var(--font-size-xxs) * 8);
+}

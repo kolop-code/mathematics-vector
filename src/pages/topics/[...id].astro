@@ -1,0 +1,38 @@
+---
+//import 'katex/dist/katex.min.css';
+
+import { getCollection, render } from 'astro:content';
+
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import List from '../../components/List.astro';
+import Sidebar from "../../components/Sidebar.astro";
+
+export async function getStaticPaths() {
+    const topics = await getCollection('topics');
+
+    return topics.map((topic) => ({
+        params: {
+            id: topic.id
+        },
+        props: {
+            topic
+        }
+    }));
+}
+
+const {topic} = Astro.props;
+
+const {Content} = await render(topic);
+
+---
+
+<BaseLayout classes="content-view">
+    <main>
+        <article class="markdown">
+            <Content />
+        </article>
+    </main>
+    <Sidebar>
+        <List short_variant={true} collection_name="topics"></List>
+    </Sidebar>
+</BaseLayout>
